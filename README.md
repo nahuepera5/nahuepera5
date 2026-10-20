@@ -6,6 +6,7 @@ I'm a Fullstack Developer with hands-on experience building web applications usi
 
 - 📖 Studying system **engineering** 
 - 🔭 Building projects in **Haskell**
+- 📦 maintainer of [**symmetric-list**](https://hackage.haskell.org/package/symmetric-list) on **Hackage**
 - 🎓 Turning **students** into Haskellers
   
 <!--
